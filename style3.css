@@ -1,0 +1,17 @@
+body {
+  background-repeat: no-repeat;
+  background-color: lightblue;
+}
+p {
+  color: gray;
+  text-align: center;
+}
+.pojok-kanan {
+  text-align: center;
+}
+button {
+  border-radius: 8px;
+  padding: 10px;
+  margin: 1px;
+  width: 50%;
+}

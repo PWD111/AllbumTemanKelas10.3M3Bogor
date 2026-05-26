@@ -1,0 +1,18 @@
+body {
+  background-repeat: no-repeat;
+  background-color: none;
+  background-image: url("ProyekBaru3[1C01714].png");
+}
+.pojok-kanan {
+  text-align: center;
+}
+button {
+  border-radius: 8px;
+  padding: 10px;
+  margin: 1px;
+  width: 50%;
+}
+p {
+  color: white;
+  text-align: center;
+}
